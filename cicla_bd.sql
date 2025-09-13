@@ -1,0 +1,15 @@
+CREATE DATABASE IF NOT EXISTS ciclotas_bd;
+USE ciclotas_bd;
+
+
+CREATE TABLE bicicletas (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    modelo VARCHAR(100) NOT NULL,
+    color VARCHAR(50) NOT NULL,
+    marca VARCHAR(100) NOT NULL,
+    precio DECIMAL(10,2) NOT NULL,
+    stock INT NOT NULL
+);
+
+SELECT * FROM bicicletas;
+
